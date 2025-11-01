@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesan Untuk Indonesia</title>
+
+    <link rel="stylesheet" href="pesann.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+      function handleSubmit(e) {
+        e.preventDefault();
+
+        document
+          .querySelectorAll(".error-text")
+          .forEach((el) => (el.textContent = ""));
+        let isValid = true;
+
+        const nama = document.getElementById("nama").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const nomor = document.getElementById("nomor").value.trim();
+        const pesan = document.getElementById("pesan").value.trim();
+
+        const namaRegex = /^[A-Za-z\s.]+$/;
+        if (nama.length < 3) {
+          document.getElementById("namaError").textContent =
+            "Nama minimal 3 karakter.";
+          isValid = false;
+        } else if (!namaRegex.test(nama)) {
+          document.getElementById("namaError").textContent =
+            "Nama hanya boleh mengandung huruf, spasi, dan titik.";
+          isValid = false;
+        }
+        
+        const emailRegex = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+        if (email === "" || !emailRegex.test(email)) {
+          document.getElementById("emailError").textContent =
+            "Format Email tidak valid!";
+          isValid = false;
+        }
+        
+        const nomorRegex = /^[0-9]+$/;
+        if (nomor.length < 8 || !nomorRegex.test(nomor)) {
+          document.getElementById("nomorError").textContent =
+            "Nomor telepon tidak valid (minimal 8 angka).";
+          isValid = false;
+        }
+        
+        if (pesan.length < 15) {
+          document.getElementById("pesanError").textContent =
+            "Pesan semangat minimal 15 karakter.";
+          isValid = false;
+        }
+
+        if (isValid) {
+          const formWrapper = document.querySelector(".form-wrapper");
+          formWrapper.classList.add("success-animation");
+
+          Swal.fire({
+            title: "PESAN TERCATAT!",
+            html: `Terima kasih banyak, ${nama}!<br>Pesan semangat Anda akan menginspirasi Bumi Pertiwi. <br><br> MERDEKA!`,
+            icon: "success", 
+            confirmButtonText: "Lanjutkan",
+            timer: 4000, 
+            customClass: {
+              popup: "swal2-custom-popup",
+              title: "swal2-custom-title",
+              confirmButton: "swal2-custom-button",
+            },
+          }).then(() => {
+            window.location.href = "index.html";
+          });
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="background-texture"></div>
+    <div class="form-container">
+      <div class="form-wrapper">
+        <h2 class="form-title">Pesan Penuh Semangat untuk Bumi Pertiwi 🇮🇩</h2>
+
+        <form id="pesanForm" onsubmit="handleSubmit(event)">
+          <div class="input-group">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Contoh: Ir. Soekarno"
+              required
+            />
+            <small class="error-text" id="namaError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Alamat Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contoh@indonesia.id"
+              required
+            />
+            <small class="error-text" id="emailError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="nomor">Nomor Telepon</label>
+            <input
+              type="text"
+              id="nomor"
+              name="nomor"
+              placeholder="Contoh: 081xxxxxxxx"
+              required
+            />
+            <small class="error-text" id="nomorError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="pesan">Pesan Perjuangan & Harapan</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              rows="5"
+              placeholder="Tuliskan cita-cita dan harapan terbaikmu di sini..."
+              required
+            ></textarea>
+            <small class="error-text" id="pesanError"></small>
+          </div>
+
+          <button type="submit" class="submit-btn">KIRIM PESAN</button>
+        </form>
+
+        <p class="quote-footer">"Kemerdekaan hanyalah jembatan emas."</p>
+      </div>
+    </div>
+  </body>
+</html>

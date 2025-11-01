@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pahlawan - Pahlawan Indonesia</title>
+    <link rel="stylesheet" href="pahlawann.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="navbar-left">
+          <img src="gambar/dirgahayu.png" alt="Logo Kemerdekaan Merah Putih" />
+        </div>
+        <ul class="navbar-right">
+          <li><a href="index.html">Beranda</a></li>
+          <li>
+            <a href="pahlawan.html" class="active">Pahlawan - Pahlawan</a>
+          </li>
+          <li>
+            <a href="pesan.html">
+              <button class="pesan">Pesan Untuk Indonesia</button>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content-wrapper">
+      <h1 class="main-heading">Pahlawan Nasional Republik Indonesia</h1>
+
+      <section class="cards">
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-soekarno'); return false;"
+          >
+            <img src="gambar/ir.soekarno.png" alt="Foto Ir. Soekarno" />
+          </a>
+          <div class="card-info">
+            <h3>Ir. Soekarno</h3>
+            <p class="julukan">Bapak Proklamator</p>
+            <blockquote class="kutipan">
+              "Berikan aku 1.000 orang tua, niscaya akan kucabut Semeru dari
+              akarnya. Berikan aku 10 pemuda, niscaya akan kuguncang dunia!"
+            </blockquote>
+            <p class="asal">Surabaya, Jawa Timur</p>
+            <p class="tahun">6 Juni 1901</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-hatta'); return false;"
+          >
+            <img
+              src="gambar/mohammadhatta.png"
+              alt="Foto Drs. Mohammad Hatta"
+            />
+          </a>
+          <div class="card-info">
+            <h3>Drs. Mohammad Hatta</h3>
+            <p class="julukan">Bapak Koperasi Indonesia</p>
+            <blockquote class="kutipan">
+              "Kurang cerdas bisa diperbaiki dengan belajar, kurang cakap bisa
+              dihilangkan dengan pengalaman, tapi kalau tidak jujur, tidak ada
+              obatnya."
+            </blockquote>
+            <p class="asal">Bukittinggi, Sumatera Barat</p>
+            <p class="tahun">12 Agustus 1902</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-sutan-syahrir'); return false;"
+          >
+            <img src="gambar/sutansjahrir.png" alt="Sutan Syahrir" />
+          </a>
+          <div class="card-info">
+            <h3>Sutan Syahrir</h3>
+            <p class="julukan">Perdana Menteri Pertama RI</p>
+            <blockquote class="kutipan">
+              "Bila kaum muda yang telah terlatih, sanggup memimpin dengan
+              tulus, maka kemerdekaan dapat ditegakkan."
+            </blockquote>
+            <p class="asal">Padang Panjang, Sumatera Barat</p>
+            <p class="tahun">5 Maret 1909</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-sudirman'); return false;"
+          >
+            <img src="gambar/jenderal.png" alt="Foto Raden Soedirman" />
+          </a>
+          <div class="card-info">
+            <h3>Raden Soedirman</h3>
+            <p class="julukan">Panglima Besar</p>
+            <blockquote class="kutipan">
+              "Kita tentara Republik akan mempertahankan kedaulatan negara
+              sampai titik darah penghabisan."
+            </blockquote>
+            <p class="asal">Purbalingga, Jawa Tengah</p>
+            <p class="tahun">24 Januari 1916</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-cutnyakdhien'); return false;"
+          >
+            <img src="gambar/cutnyakdhien.png" alt="Foto Cut Nyak Dhien" />
+          </a>
+          <div class="card-info">
+            <h3>Cut Nyak Dhien</h3>
+            <p class="julukan">Srikandi Aceh</p>
+            <blockquote class="kutipan">
+              "Selama masih bernafas, saya akan terus melawan Belanda."
+            </blockquote>
+            <p class="asal">Aceh Besar, Aceh</p>
+            <p class="tahun">sekitar 1848</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-kartini'); return false;"
+          >
+            <img src="gambar/r.a.kartini.png" alt="Foto Raden Ajeng Kartini" />
+          </a>
+          <div class="card-info">
+            <h3>Raden Ajeng Kartini</h3>
+            <p class="julukan">Pelopor Emansipasi Wanita</p>
+            <blockquote class="kutipan">
+              "Habis gelap, terbitlah terang."
+            </blockquote>
+            <p class="asal">Jepara, Jawa Tengah</p>
+            <p class="tahun">21 April 1879</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-dewantara'); return false;"
+          >
+            <img
+              src="gambar/kihadjardewantara.png"
+              alt="Foto Raden Mas Soewardi Soerjaningrat (Ki Hajar Dewantara)"
+            />
+          </a>
+          <div class="card-info">
+            <h3>Raden Mas Soewardi Soerjaningrat</h3>
+            <p class="julukan">Bapak Pendidikan Nasional</p>
+            <blockquote class="kutipan">
+              "Ing ngarsa sung tulada, ing madya mangun karsa, tut wuri
+              handayani."
+            </blockquote>
+            <p class="asal">Yogyakarta</p>
+            <p class="tahun">2 Mei 1889</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-diponegoro'); return false;"
+          >
+            <img
+              src="gambar/pangerandiponegoro.png"
+              alt="Pangeran Diponegoro"
+            />
+          </a>
+          <div class="card-info">
+            <h3>Pangeran Diponegoro</h3>
+            <p class="julukan">Pahlawan Perang Jawa</p>
+            <blockquote class="kutipan">
+              "Hidup atau mati, kami pasti kembali. Dan itu janji kami kepada
+              bumi pertiwi."
+            </blockquote>
+            <p class="asal">Ngayogyakarta Hadiningrat, Yogyakarta</p>
+            <p class="tahun">11 November 1785</p>
+          </div>
+        </article>
+
+        <article class="card-pahlawan">
+          <a
+            href="#"
+            class="image-link"
+            onclick="openModal('modal-hasanuddin'); return false;"
+          >
+            <img src="gambar/sultanhassannuddin.png" alt="Sultan Hasanuddin" />
+          </a>
+          <div class="card-info">
+            <h3>Sultan Hasanuddin</h3>
+            <p class="julukan">Ayam Jantan dari Timur</p>
+            <blockquote class="kutipan">
+              "Lebih baik mati berkalang tanah daripada hidup dijajah oleh
+              bangsa asing."
+            </blockquote>
+            <p class="asal">Makassar, Sulawesi Selatan</p>
+            <p class="tahun">12 Januari 1631</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div id="modal-soekarno" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-soekarno')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Ir. Soekarno</h2>
+          <p class="modal-julukan">Bapak Proklamator & Presiden Pertama RI</p>
+          <img
+            src="gambar/ir.soekarno.png"
+            alt="Foto Ir. Soekarno (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Soekarno, lahir di Surabaya pada 6 Juni 1901. Bersama Mohammad
+            Hatta, ia memproklamasikan kemerdekaan Indonesia pada 17 Agustus
+            1945. Beliau adalah tokoh sentral dalam perjuangan kemerdekaan dan
+            menjabat sebagai Presiden pertama Republik Indonesia dari tahun 1945
+            hingga 1967. Sumbangsihnya yang paling monumental adalah perumusan
+            Pancasila sebagai dasar negara.
+          </p>
+          <p>
+            Soekarno meninggal pada 21 Juni 1970 dan dimakamkan di Blitar, Jawa
+            Timur.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-hatta" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-hatta')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Drs. Mohammad Hatta</h2>
+          <p class="modal-julukan">
+            Bapak Koperasi Indonesia & Wakil Presiden Pertama RI
+          </p>
+          <img
+            src="gambar/mohammadhatta.png"
+            alt="Foto Drs. Mohammad Hatta (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Mohammad Hatta, lahir di Bukittinggi pada 12 Agustus 1902. Beliau
+            adalah Wakil Presiden pertama dan tokoh utama di balik perekonomian
+            dan koperasi Indonesia. Hatta dikenal karena kejujuran, disiplin,
+            dan pemikiran rasionalnya. Perannya sangat vital dalam mendampingi
+            Soekarno saat proklamasi, menunjukkan dwitunggal kepemimpinan
+            Indonesia.
+          </p>
+          <p>Hatta meninggal pada 14 Maret 1980 dan dimakamkan di Jakarta.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-sutan-syahrir" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-sutan-syahrir')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Sutan Syahrir</h2>
+          <p class="modal-julukan">Perdana Menteri Pertama RI</p>
+          <img
+            src="gambar/sutansjahrir.png"
+            alt="Sutan Syahrir"
+            class="modal-img"
+          />
+          <p>
+            Sutan Syahrir (1909-1966) adalah seorang politikus dan Perdana
+            Menteri pertama Republik Indonesia. Dikenal sebagai tokoh yang gigih
+            memperjuangkan kemerdekaan melalui jalur diplomasi, ia memimpin
+            kabinet di awal kemerdekaan. Syahrir juga merupakan seorang
+            intelektual yang mendirikan Partai Sosialis Indonesia (PSI) dan
+            dikenal memiliki sikap nonkooperatif terhadap Jepang selama masa
+            pendudukan.
+          </p>
+          <p>
+            Ia berperan dalam mengorganisasi kemerdekaan Indonesia bersama
+            Soekarno dan Hatta. Sebagai diplomat ulung, ia aktif dalam
+            memperjuangkan pengakuan kedaulatan Indonesia di dunia
+            internasional.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-sudirman" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-sudirman')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Jenderal Besar Raden Soedirman</h2>
+          <p class="modal-julukan">
+            Panglima Besar Tentara Keamanan Rakyat (TKR)
+          </p>
+          <img
+            src="gambar/jenderal.png"
+            alt="Foto Jenderal Sudirman (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Beliau adalah jenderal termuda pada masanya dan pimpinan tertinggi
+            dalam perang gerilya melawan Belanda. Meskipun dalam kondisi sakit
+            parah (paru-paru), ia memimpin pasukannya bergerilya dari dalam
+            tandu, menunjukkan semangat juang yang tak pernah padam.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-cutnyakdhien" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-cutnyakdhien')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Cut Nyak Dhien</h2>
+          <p class="modal-julukan">Srikandi dari Aceh</p>
+          <img
+            src="gambar/cutnyakdhien.png"
+            alt="Foto Cut Nyak Dhien (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Pahlawan wanita tangguh yang memimpin perang gerilya di Aceh melawan
+            Belanda. Semangatnya tidak pernah pudar meskipun suaminya gugur. Ia
+            diasingkan ke Sumedang karena dianggap masih membahayakan posisi
+            Belanda.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-kartini" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-kartini')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Raden Ajeng Kartini</h2>
+          <p class="modal-julukan">Pelopor Emansipasi Wanita Indonesia</p>
+          <img
+            src="gambar/r.a.kartini.png"
+            alt="Foto R.A. Kartini (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Dikenal karena surat-suratnya yang kemudian dibukukan menjadi "Habis
+            Gelap Terbitlah Terang," yang menyuarakan pentingnya pendidikan bagi
+            wanita pribumi dan kesetaraan hak. Hari kelahirannya kini
+            diperingati sebagai Hari Kartini.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-dewantara" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-dewantara')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Raden Mas Soewardi Soerjaningrat (Ki Hajar Dewantara)</h2>
+          <p class="modal-julukan">Bapak Pendidikan Nasional</p>
+          <img
+            src="gambar/kihadjardewantara.png"
+            alt="Foto Ki Hajar Dewantara (Modal)"
+            class="modal-img"
+          />
+          <p>
+            Pendiri Taman Siswa, sebuah institusi pendidikan yang memberikan
+            kesempatan kepada pribumi untuk memperoleh pendidikan. Semboyan
+            terkenalnya "Ing ngarsa sung tulada, ing madya mangun karsa, tut
+            wuri handayani" menjadi pedoman pendidikan nasional hingga kini.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-diponegoro" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-diponegoro')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Pangeran Diponegoro</h2>
+          <p class="modal-julukan">Pahlawan Perang Jawa</p>
+          <img
+            src="gambar/pangerandiponegoro.png"
+            alt="Pangeran Diponegoro"
+            class="modal-img"
+          />
+          <p>
+            Bendara Pangeran Harya Dipanegara (1785-1855) adalah putra sulung
+            Sultan Hamengkubuwana III dan merupakan pemimpin Perang Jawa
+            (1825-1830), perlawanan terbesar terhadap penjajah Belanda di Jawa.
+            Perjuangannya ini dikenal gigih dan memerlukan upaya besar dari
+            pihak kolonial untuk menumpasnya.
+          </p>
+          <p>
+            Diponegoro secara resmi ditetapkan sebagai Pahlawan Nasional pada
+            tanggal 6 November 1973.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-hasanuddin" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('modal-hasanuddin')"
+          >&times;</span
+        >
+        <div class="modal-body">
+          <h2>Sultan Hasanuddin</h2>
+          <p class="modal-julukan">Ayam Jantan dari Timur</p>
+          <img
+            src="gambar/sultanhassannuddin.png"
+            alt="Sultan Hasanuddin"
+            class="modal-img"
+          />
+          <p>
+            Sultan Hasanuddin (1631-1670) adalah Raja Gowa ke-16 dari Kesultanan
+            Gowa di Sulawesi Selatan. Ia terkenal karena ketegasan dan
+            keberaniannya melawan kolonial Belanda (VOC), sehingga ia mendapat
+            julukan **"Ayam Jantan dari Timur"**.
+          </p>
+          <p>
+            Ia memimpin perlawanan untuk mengusir Belanda dan menyatukan Ternate
+            dan Tidore untuk menghadapi penjajah.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function openModal(modalId) {
+        document.getElementById(modalId).style.display = "block";
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal(modalId) {
+        document.getElementById(modalId).style.display = "none";
+        document.body.style.overflow = "auto";
+      }
+
+      window.onclick = function (event) {
+        if (event.target.classList.contains("modal")) {
+          event.target.style.display = "none";
+          document.body.style.overflow = "auto";
+        }
+      };
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const cards = document.querySelectorAll(".card-pahlawan");
+        let delayCounter = 0;
+
+        const options = {
+          threshold: 0.1,
+          rootMargin: "0px 0px -50px 0px",
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            const card = entry.target;
+
+            if (entry.isIntersecting) {
+              card.style.transitionDelay = `${delayCounter * 0.1}s`;
+              delayCounter++;
+
+              if (delayCounter >= 3) {
+                delayCounter = 0;
+              }
+
+              card.classList.add("reveal");
+            } else {
+              if (card.getBoundingClientRect().top < 0) {
+                card.classList.remove("reveal");
+                card.style.transitionDelay = "0s";
+              }
+
+              delayCounter = 0;
+            }
+          });
+        }, options);
+
+        cards.forEach((card) => {
+          observer.observe(card);
+        });
+      });
+    </script>
+  </body>
+</html>
